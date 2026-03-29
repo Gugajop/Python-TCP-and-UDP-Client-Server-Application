@@ -1,0 +1,31 @@
+2026-03-18 15:46:37 - INFO - MAIN - ==================================================
+2026-03-18 15:46:37 - INFO - MAIN - STARTING TCP/UDP CLIENT-SERVER APPLICATION
+2026-03-18 15:46:37 - INFO - MAIN - ==================================================
+2026-03-18 15:46:37 - INFO - MAIN - Command: udp server
+2026-03-18 15:46:37 - INFO - MAIN - UDP server logger created
+2026-03-18 15:46:37 - INFO - MAIN - Starting UDP server
+2026-03-18 15:46:37 - INFO - SERVER - UDP - Creating UDP server socket on 0.0.0.0:13377
+2026-03-18 15:46:37 - INFO - SERVER - UDP - Socket bound to 0.0.0.0:13377
+2026-03-18 15:46:37 - INFO - SERVER - UDP - ==================================================
+2026-03-18 15:46:37 - INFO - SERVER - UDP - UDP SERVER IS RUNNING
+2026-03-18 15:46:37 - INFO - SERVER - UDP - ==================================================
+2026-03-18 15:47:16 - INFO - MAIN - ==================================================
+2026-03-18 15:47:16 - INFO - MAIN - STARTING TCP/UDP CLIENT-SERVER APPLICATION
+2026-03-18 15:47:16 - INFO - MAIN - ==================================================
+2026-03-18 15:47:16 - INFO - MAIN - Command: udp client
+2026-03-18 15:47:16 - INFO - MAIN - UDP client logger created
+2026-03-18 15:47:16 - INFO - MAIN - Sending TCP message
+2026-03-18 15:47:16 - INFO - CLIENT - UDP - Preparing to send message to 0.0.0.0:13377
+2026-03-18 15:47:16 - INFO - CLIENT - UDP - Sending message: Helli UDP!
+2026-03-18 15:47:16 - INFO - CLIENT - UDP - Waiting for response...
+2026-03-18 15:47:16 - INFO - SERVER - UDP - Received from 127.0.0.1:34604: Helli UDP!
+2026-03-18 15:47:16 - INFO - SERVER - UDP - Sending response to 127.0.0.1:34604: Server received: Helli UDP!
+2026-03-18 15:47:16 - INFO - CLIENT - UDP - Response recieved: Server received: Helli UDP!
+2026-03-18 15:47:16 - INFO - MAIN - Message delivered successfully
+2026-03-18 15:47:16 - INFO - MAIN - ==================================================
+2026-03-18 15:47:16 - INFO - MAIN - TCP/UDP CLIENT-SERVER APPLICATION STOPPED
+2026-03-18 15:47:16 - INFO - MAIN - ==================================================
+2026-03-18 15:47:40 - INFO - SERVER - UDP - Server socket closed
+2026-03-18 15:47:40 - INFO - SERVER - UDP - ==================================================
+2026-03-18 15:47:40 - INFO - SERVER - UDP - UDP SERVER SHUTDOWN
+2026-03-18 15:47:40 - INFO - SERVER - UDP - ==================================================
